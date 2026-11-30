@@ -53,6 +53,7 @@ const weeklyData = [
   { week: "Nov 02", engagements: 0, likes: 0, comments: 0, shares: 0, views: 1, posts: 1 },
   { week: "Nov 09", engagements: 4, likes: 1, comments: 0, shares: 3, views: 120, posts: 1 },
   { week: "Nov 16", engagements: 2, likes: 0, comments: 0, shares: 2, views: 53, posts: 1 },
+  { week: "Nov 23", engagements: 1, likes: 1, comments: 0, shares: 0, views: 41, posts: 1 },
 ];
 
 const monthlyData = [
@@ -66,11 +67,11 @@ const monthlyData = [
   { month: "Aug",  engagements: 288, likes: 260, comments: 4,  shares: 24,  views: 26474, posts: 57 },
   { month: "Sep",  engagements: 96,  likes: 85,  comments: 4,  shares: 7,   views: 10414, posts: 43 },
   { month: "Oct",  engagements: 54,  likes: 50,  comments: 1,  shares: 3,   views: 8458,  posts: 43 },
-  { month: "Nov", engagements: 6, likes: 1, comments: 0, shares: 5, views: 174, posts: 3 },
+  { month: "Nov", engagements: 7, likes: 2, comments: 0, shares: 5, views: 215, posts: 4 },
 ];
 
 const topPosts = [
-  { date: "Nov 19", engagements: 2, likes: 0, views: 53, title: "What does it actually feel like to leave the only firm you have ever known?" },
+  { date: "Nov 26", engagements: 1, likes: 1, views: 41, title: "What does it actually take to help a financial advisor make the biggest career decision of…" },
 ];
 
 // ── Derived from data arrays (update by adding rows to weeklyData/monthlyData) ──
@@ -344,7 +345,7 @@ export default function App() {
           <KpiCard source="YouTube · Advisor Talk" label={`Total Engagements (${weekLabel})`} value={latestWeek.engagements.toLocaleString()} delta={engMoM} deltaLabel={`vs prior week (${prevWeek.engagements})`} accent={YT_RED} large />
           <KpiCard source="YouTube · Advisor Talk" label={`Total Likes (${weekLabel})`} value={latestWeek.likes.toLocaleString()} delta={likesMoM} deltaLabel={`vs prior week (${prevWeek.likes})`} accent={YT_RED} />
           <KpiCard source="YouTube · Advisor Talk" label={`Total Video Views (${weekLabel})`} value={latestWeek.views.toLocaleString()} delta={viewsMoM} deltaLabel={`vs prior week (${prevWeek.views.toLocaleString()})`} accent={BLUE} />
-          <KpiCard source="YouTube · Advisor Talk" label="Subscribers" value="2,260" accent={GREEN} sub={`${_wEndMon} ${_wEndDay}, ${DATA_YEAR} · +0 this week`} />
+          <KpiCard source="YouTube · Advisor Talk" label="Subscribers" value="0" accent={GREEN} sub={`${_wEndMon} ${_wEndDay}, ${DATA_YEAR} · -2260 this week`} />
         </div>
 
         {/* ROW 2: CHARTS */}
