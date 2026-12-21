@@ -56,6 +56,7 @@ const weeklyData = [
   { week: "Nov 23", engagements: 1, likes: 1, comments: 0, shares: 0, views: 41, posts: 1 },
   { week: "Nov 30", engagements: 4, likes: 2, comments: 0, shares: 2, views: 76, posts: 9 },
   { week: "Dec 07", engagements: 51, likes: 43, comments: 1, shares: 7, views: 4844, posts: 16 },
+  { week: "Dec 14", engagements: 39, likes: 31, comments: 1, shares: 7, views: 3758, posts: 14 },
 ];
 
 const monthlyData = [
@@ -70,13 +71,13 @@ const monthlyData = [
   { month: "Sep",  engagements: 96,  likes: 85,  comments: 4,  shares: 7,   views: 10414, posts: 43 },
   { month: "Oct",  engagements: 54,  likes: 50,  comments: 1,  shares: 3,   views: 8458,  posts: 43 },
   { month: "Nov", engagements: 11, likes: 4, comments: 0, shares: 7, views: 291, posts: 13 },
-  { month: "Dec", engagements: 51, likes: 43, comments: 1, shares: 7, views: 4844, posts: 16 },
+  { month: "Dec", engagements: 90, likes: 74, comments: 2, shares: 14, views: 8602, posts: 30 },
 ];
 
 const topPosts = [
-  { date: "Dec 7", engagements: 12, likes: 12, views: 1100, title: "Someone on your team who doesn't believe in financial planning is an anchor off the back o…" },
-  { date: "Dec 9", engagements: 7, likes: 7, views: 987, title: "Buyers pay 7x today because they plan to grow your business and sell it at 15x in 5 to 8 y…" },
-  { date: "Dec 10", engagements: 5, likes: 0, views: 46, title: "Chris Shaw spent time recruiting advisors to the independent side, then went back to a wir…" },
+  { date: "Dec 14", engagements: 17, likes: 15, views: 1053, title: "Independence isn't for every financial advisor. Frank told one advisor not to go: no inter…" },
+  { date: "Dec 15", engagements: 8, likes: 6, views: 573, title: "I'm 54. At 62 you're still young and you probably don't need the income from the business.…" },
+  { date: "Dec 14", engagements: 4, likes: 4, views: 695, title: "Waiting until you feel ready is still a decision. If you know a supported independent mode…" },
 ];
 
 // ── Derived from data arrays (update by adding rows to weeklyData/monthlyData) ──
@@ -350,7 +351,7 @@ export default function App() {
           <KpiCard source="YouTube · Advisor Talk" label={`Total Engagements (${weekLabel})`} value={latestWeek.engagements.toLocaleString()} delta={engMoM} deltaLabel={`vs prior week (${prevWeek.engagements})`} accent={YT_RED} large />
           <KpiCard source="YouTube · Advisor Talk" label={`Total Likes (${weekLabel})`} value={latestWeek.likes.toLocaleString()} delta={likesMoM} deltaLabel={`vs prior week (${prevWeek.likes})`} accent={YT_RED} />
           <KpiCard source="YouTube · Advisor Talk" label={`Total Video Views (${weekLabel})`} value={latestWeek.views.toLocaleString()} delta={viewsMoM} deltaLabel={`vs prior week (${prevWeek.views.toLocaleString()})`} accent={BLUE} />
-          <KpiCard source="YouTube · Advisor Talk" label="Subscribers" value="2,280" accent={GREEN} sub={`${_wEndMon} ${_wEndDay}, ${DATA_YEAR} · +10 this week`} />
+          <KpiCard source="YouTube · Advisor Talk" label="Subscribers" value="2,280" accent={GREEN} sub={`${_wEndMon} ${_wEndDay}, ${DATA_YEAR} · +0 this week`} />
         </div>
 
         {/* ROW 2: CHARTS */}
